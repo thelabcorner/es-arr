@@ -1,0 +1,34 @@
+{
+  "repo": "es-arr",
+  "svgSha256": "01a9bed2ef7a6f25e036f96340b36341beb482bd630acb59f4156df17dc15cb9",
+  "stillSha256": "4708996eba2d3a636a392b5c6c34574037713a9b30e0d82dac04869566bc957c",
+  "browser": "Chromium 159.0.8154.59",
+  "viewport": [
+    600,
+    200
+  ],
+  "checks": {
+    "visibleLabels": 2,
+    "titleAndSubtitleBounds": [
+      {
+        "x": 44,
+        "w": 301.627197265625,
+        "y": 134,
+        "h": 102
+      },
+      {
+        "x": 49,
+        "w": 213.45584106445312,
+        "y": 231,
+        "h": 22
+      }
+    ],
+    "sampledFrames": 4,
+    "distinctFrames": 4,
+    "pixelIdenticalLoopSeam": true,
+    "reducedMotion": true,
+    "standaloneImagePlayback": true,
+    "reducedMotionPictureSource": true,
+    "scriptless": true
+  }
+}
