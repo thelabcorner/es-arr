@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme-hero/hero-still.svg">
-  <img src="assets/readme-hero/hero.svg" alt="ESARR. Modern array operations. An indexed array transforms by stable value ordering, with elements following separate spatial trajectories." width="100%">
+  <img src="assets/readme-hero/hero.svg" alt="ESARR. Modern array operations. A concrete array filters selected vector objects by size. Matching objects compact into the output row in original order; excluded objects remain visible in the input row." width="100%">
 </picture>
 
 The Full Array Surface for Adobe ExtendScript (ES3)

@@ -2,7 +2,7 @@
   "repo": "es-arr",
   "title": "ESARR",
   "subtitle": "Modern array operations.",
-  "description": "An indexed array transforms by stable value ordering, with elements following separate spatial trajectories.",
+  "description": "A concrete array filters selected vector objects by size. Matching objects compact into the output row in original order; excluded objects remain visible in the input row.",
   "versions": {
     "sieve": "15ce4ab6d9b5021e63f156a1c1683f36158a179f",
     "phasor": "00c45d604b15c9178000f2b9d264e4b5a2deba2d"
@@ -13,79 +13,198 @@
     1200,
     400
   ],
-  "duration": 8000,
+  "duration": 10000,
   "fps": 16,
-  "svgSha256": "01a9bed2ef7a6f25e036f96340b36341beb482bd630acb59f4156df17dc15cb9",
-  "stillSha256": "4708996eba2d3a636a392b5c6c34574037713a9b30e0d82dac04869566bc957c",
+  "svgSha256": "48673a41f850baffd7487947cf57c158fd81481321651f394a91e9ec52c2e24d",
+  "stillSha256": "dd3d5bf25c5e25ef97fc5838b0427cb3b550e4dff742aadb21ccd8b849935be4",
   "sieveReport": {
     "strategy": "hybrid",
     "objective": "playback",
-    "width": 216,
-    "height": 156,
-    "columns": 216,
-    "rows": 156,
-    "cells": 33696,
-    "intervals": 128,
-    "sampleCount": 4346784,
-    "durationMs": 8000,
+    "width": 320,
+    "height": 224,
+    "columns": 320,
+    "rows": 224,
+    "cells": 71680,
+    "intervals": 160,
+    "sampleCount": 11540480,
+    "durationMs": 10000,
     "fps": 16,
-    "bytes": 1791435,
-    "staticCells": 25525,
-    "dynamicCells": 8171,
-    "changedCells": 60350,
+    "bytes": 802869,
+    "staticCells": 64966,
+    "dynamicCells": 6714,
+    "changedCells": 24250,
     "loopSeamCells": 0,
-    "cohorts": 4133,
-    "tracks": 235,
-    "paths": 236,
-    "geometryCopies": 64484,
-    "selectionScore": 2753995,
+    "cohorts": 1051,
+    "tracks": 171,
+    "paths": 172,
+    "geometryCopies": 26628,
+    "selectionScore": 1503285,
     "candidateBytes": {
-      "cohorts": 1609337,
-      "intervals": 1211203,
-      "dyadic": 2450918,
-      "hybrid": 1791435
+      "frames": 2027202,
+      "cohorts": 483051,
+      "intervals": 538639,
+      "dyadic": 936885,
+      "hybrid": 802869
     },
     "candidateMetrics": {
+      "frames": {
+        "bytes": 2027202,
+        "tracks": 1,
+        "paths": 2,
+        "geometryCopies": 72531,
+        "score": 8112904,
+        "peakVisibleTracks": 1
+      },
       "cohorts": {
-        "bytes": 1609337,
-        "tracks": 4133,
-        "paths": 4134,
-        "geometryCopies": 8171,
-        "score": 18538105
+        "bytes": 483051,
+        "tracks": 1051,
+        "paths": 1052,
+        "geometryCopies": 6714,
+        "score": 4787947
       },
       "intervals": {
-        "bytes": 1211203,
-        "tracks": 1348,
-        "paths": 1349,
-        "geometryCopies": 33744,
-        "score": 6732611,
-        "peakVisibleTracks": 352
+        "bytes": 538639,
+        "tracks": 757,
+        "paths": 758,
+        "geometryCopies": 12199,
+        "score": 3639311,
+        "peakVisibleTracks": 141
       },
       "dyadic": {
-        "bytes": 2450918,
-        "tracks": 159,
-        "paths": 160,
-        "geometryCopies": 89612,
-        "score": 3102182,
+        "bytes": 936885,
+        "tracks": 153,
+        "paths": 154,
+        "geometryCopies": 31601,
+        "score": 1563573,
         "peakVisibleTracks": 7
       },
       "hybrid": {
-        "bytes": 1791435,
-        "tracks": 235,
-        "paths": 236,
-        "geometryCopies": 64484,
-        "score": 2753995,
-        "peakVisibleTracks": 35
+        "bytes": 802869,
+        "tracks": 171,
+        "paths": 172,
+        "geometryCopies": 26628,
+        "score": 1503285,
+        "peakVisibleTracks": 20
       }
     },
-    "skippedCandidates": [
-      "frames"
-    ],
-    "skipReasons": {
-      "frames": "byte lower bound"
-    },
+    "skippedCandidates": [],
+    "skipReasons": {},
     "frameError": "zero at sampled grid states",
     "continuousError": "not certified"
   },
-  "phasorReport": null
+  "phasorReport": {
+    "status": "exact",
+    "guarantee": "structural-under-preconditions-not-browser-certified",
+    "effects": [
+      {
+        "target": "story-motion-1",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-1",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cx",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "cy",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-2",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-3",
+        "property": "width",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      },
+      {
+        "target": "story-motion-4",
+        "property": "opacity",
+        "lowering": "native-smil-scalar",
+        "rule": "structural-equivalence-candidate",
+        "browserVerification": "not-run"
+      }
+    ],
+    "bytes": 2568
+  },
+  "design": {
+    "revision": 4,
+    "language": "NCM Illustrator-inspired semantic workflow",
+    "conceptualNotProtocolTrace": true,
+    "semanticDescription": "A concrete array filters selected vector objects by size. Matching objects compact into the output row in original order; excluded objects remain visible in the input row.",
+    "artboard": [
+      320,
+      224
+    ],
+    "visibleText": "title and subtitle only",
+    "timeline": {
+      "in": [
+        0.05,
+        0.23
+      ],
+      "out": [
+        0.55,
+        0.68
+      ],
+      "event": [
+        0.23,
+        0.55
+      ],
+      "result": [
+        0.55,
+        0.82
+      ]
+    },
+    "proof": {
+      "input": [
+        0.72,
+        0.42,
+        1,
+        0.55,
+        0.87,
+        0.41
+      ],
+      "operation": "filter(v >= 0.6)",
+      "retainedIndices": [
+        0,
+        2,
+        4
+      ],
+      "output": [
+        0.72,
+        1,
+        0.87
+      ]
+    },
+    "stillPhase": 0.5875,
+    "cellPitch": 1
+  }
 }
