@@ -179,6 +179,8 @@ async function buildAccel() {
   var espackMergeApi = await import(new URL('../espack/espack-merge.mjs', import.meta.url).href);
   var espackLibraries = await import(new URL('../espack/espack-libraries.mjs', import.meta.url).href);
   var payloadBytes = readFileSync(dll);
+  var upstream = JSON.parse(readFileSync(esb64Manifest, 'utf8'));
+  if (!upstream.libraries.some(l => l.id === 'esb64' && l.version === esb64Package.version) || !Buffer.from(upstream.accel.b64,'base64').equals(readFileSync(ESB64_ACCEL))) throw new Error('ESB64 dependency identity mismatch');
 
   var library = espackLibraries.libraryFromFile({
     id: 'esarr',

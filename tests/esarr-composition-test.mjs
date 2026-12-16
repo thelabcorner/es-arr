@@ -17,9 +17,11 @@ var libs = manifest.libraries;
 assert.equal(manifest.version, 2, 'composition manifest schema is v2');
 assert.deepEqual(libs.map(function (lib) { return lib.id; }), ['esb64', 'esarr'],
   'dependency closure is ordered dependency-first');
-assert.equal(libs[0].version, '1.3.0', 'ESB64 dependency is pinned to the released line');
+var upstream = JSON.parse(readFileSync(join(ROOT,'..','esb64','dist','ESB64.manifest.json'),'utf8'));
+assert.deepEqual(libs[0],upstream.libraries.find(l=>l.id==='esb64'));
+assert.equal(libs[0].version, upstream.libraries[0].version, 'ESB64 dependency is pinned to the released line');
 assert.equal(libs[1].version, pkg.version, 'ESARR identity uses the package version');
-assert.deepEqual(libs[1].requires, [{ id: 'esb64', range: '^1.3.0', optional: false }]);
+assert.deepEqual(libs[1].requires, [{ id: 'esb64', range: '^'+libs[0].version, optional: false }]);
 
 for (var i = 0; i < libs.length; i++) {
   var lib = libs[i];
